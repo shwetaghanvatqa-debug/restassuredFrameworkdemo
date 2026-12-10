@@ -16,7 +16,6 @@ public class PayloadTest {
         }
         """;
     }
-
     public static String updateBooking() {
 
         return """
@@ -33,7 +32,6 @@ public class PayloadTest {
         }
         """;
     }
-
     public static String partialUpdate()
     {
 
